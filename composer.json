@@ -1,0 +1,19 @@
+{
+	"name": "doubleedesign/doublee-ninja-markup",
+	"version": "0.0.1",
+	"description": "Overrides Ninja Forms' front-end HTML markup with BEM-style class names, and provides some base CSS to match.",
+	"type": "wordpress-plugin",
+	"authors": [
+		{
+			"name": "Leesa Ward",
+			"email": "leesa@doubleedesign.com.au"
+		}
+	],
+	"autoload": {
+		"psr-4": {
+			"doubleedesign\\DoubleeNinjaMarkup\\": "src/"
+		}
+	},
+	"minimum-stability": "dev",
+	"prefer-stable": true
+}
