@@ -1,0 +1,129 @@
+.form {
+
+	// app-layout.html
+	&__heading {
+	}
+
+	// app-layout.html
+	// .nf-form-content
+	&__content {
+
+		&__message {
+			&--response {
+			}
+
+			&--debug {
+			}
+		}
+
+		&__before {
+		}
+
+		&__main {
+		}
+
+		&__after {
+		}
+
+		// form-layout.html
+		&__form {
+
+			&__before {
+			}
+
+			&__main {
+			}
+
+			&__after {
+			}
+		}
+	}
+
+	// field-layout.html
+	// Equivalent of .nf-field-container
+	&-field {
+
+		// Equivalent of .nf-field-container.textbox-container, etc.
+		&--textbox {
+		}
+
+		// .nf-before-field
+		&__before {
+		}
+
+		// .nf-field
+		&__field {
+
+			// fields-wrap.html
+			// fields-wrap-no-label.html
+			// .nf-field-wrap
+			&__elements {
+
+				.form-field--label-above & {
+					display: flex;
+					flex-direction: column;
+				}
+
+				// .nf-field-label
+				&__label {
+					order: initial;
+				}
+
+				// .nf-field-element
+				&__input {
+					position: relative;
+					order: initial;
+
+					input, select, textara {
+						&[aria-invalid="true"] {
+							border-color: var(--color-error, red);
+						}
+					}
+
+					&:has(.button[type="submit"]) {
+						display: flex;
+						justify-content: flex-end;
+
+						.button {
+							font-size: var(--base-font-size);
+						}
+					}
+				}
+
+				// Wraps .nf-field-description because we can't modify that directly
+				&__description {
+					font-size: var(--font-size-sm, 0.875rem);
+				}
+			}
+		}
+
+		// .nf-after-field
+		&__after {
+			.inline-message {
+				font-size: var(--font-size-sm, 0.875rem);
+				margin-top: var(--spacing-xxs, 0.25rem);
+			}
+		}
+	}
+
+	.callout,
+	.inline-message {
+		&:empty {
+			display: none;
+		}
+
+		&:has(> :empty:only-child) {
+			display: none;
+		}
+	}
+
+	.nf-error-msg {
+		color: inherit;
+	}
+
+	.nf-input-limit {
+		&:empty {
+			display: none;
+		}
+	}
+}

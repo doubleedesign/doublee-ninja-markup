@@ -1,13 +1,15 @@
 <script id="tmpl-nf-layout" type="text/template">
-	<span id="nf-form-title-{{{ data.id }}}" class="nf-form-title">
-		{{{ ( 1 == data.settings.show_title ) ? '<h' + data.settings.form_title_heading_level + '>' + data.settings.title + '</h' + data.settings.form_title_heading_level + '>' : '' }}}
-	</span>
-	<div class="nf-form-wrap ninja-forms-form-wrap">
-		<div class="nf-response-msg"></div>
-		<div class="nf-debug-msg"></div>
-		<div class="nf-before-form"></div>
-		<div class="nf-form-layout"></div>
-		<div class="nf-after-form"></div>
+	{{{ ( 1 == data.settings.show_title ) ?
+		'<h' + data.settings.form_title_heading_level + ' id="nf-form-title-' + data.id + '" class="form__heading">'
+			+ data.settings.title +
+		'</h' + data.settings.form_title_heading_level + '>'
+	: '' }}}
+	<div class="form__content nf-form-wrap">
+		<div class="form__content__message--response callout nf-response-msg" data-color-theme="success"></div>
+		<div class="form__content__message--debug nf-debug-msg"></div>
+		<div class="form__content__before nf-before-form"></div>
+		<div class="form__content__main nf-form-layout"></div>
+		<div class="form__fontent__after nf-after-form"></div>
 	</div>
 </script>
 
