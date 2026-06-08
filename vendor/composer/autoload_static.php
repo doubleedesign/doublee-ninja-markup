@@ -7,14 +7,14 @@ namespace Composer\Autoload;
 class ComposerStaticInitaa0111f9b3238d671c42140b9c5b2acd
 {
     public static $prefixLengthsPsr4 = array (
-        'd' => 
+        'd' =>
         array (
             'doubleedesign\\DoubleeNinjaMarkup\\' => 33,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'doubleedesign\\DoubleeNinjaMarkup\\' => 
+        'doubleedesign\\DoubleeNinjaMarkup\\' =>
         array (
             0 => __DIR__ . '/../..' . '/src',
         ),
